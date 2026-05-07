@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dev Kumar | IAM Backend Engineer</title>
+    <meta name="description" content="Dev Kumar portfolio focused on IAM backend systems, Google Identity Platform, OAuth/OIDC, JWT/JWKS validation, GCP microservices, event-driven APIs, and deployment verification.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <div class="nav-links">
+          <a href="#focus">Focus</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Profiles</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero-section" id="top">
+        <canvas id="identityCanvas" aria-hidden="true"></canvas>
+        <div class="hero-grid"></div>
+        <div class="hero-content reveal visible">
+          <p class="eyebrow">IAM / GIP / OAuth 2.0 / OIDC / JWT / GCP / Microservices</p>
+          <h1>Backend identity systems that stay <span id="dynamicText">strict under load.</span></h1>
+          <p class="hero-copy">
+            I build secure service boundaries for cloud platforms: tenant isolation, OAuth/OIDC flows, JWT signature
+            validation, JWKS rotation, event-driven APIs, deployment verification, and observability that keeps auth
+            behavior explainable when production gets noisy.
+          </p>
+          <div class="hero-actions" aria-label="Profile links">
+            <a class="button primary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            <a class="button secondary" href="#projects">Project Proof</a>
+          </div>
+        </div>
+        <div class="hero-status reveal visible" aria-label="IAM backend focus areas">
+          <div class="status-row">
+            <span class="status-key">tenant</span>
+            <span>GIP, SAML/OIDC, allowlists</span>
+          </div>
+          <div class="status-row">
+            <span class="status-key">token</span>
+            <span>JWT, JWKS, kid rotation</span>
+          </div>
+          <div class="status-row">
+            <span class="status-key">service</span>
+            <span>Python, Go, Java, REST, gRPC</span>
+          </div>
+          <div class="status-row">
+            <span class="status-key">verify</span>
+            <span>Harness, AppDynamics, OTel</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="focus">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Security Craft</p>
+          <h2>Auth flows should fail closed and explain why.</h2>
+          <p>
+            The work I keep choosing is the careful part of backend engineering: turning identity rules into predictable
+            runtime behavior, closing ambiguity at trust boundaries, and making every release prove it did not weaken the
+            path.
+          </p>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="500">0</span>
+            <span class="metric-suffix">K+</span>
+            <h3>Monthly requests</h3>
+            <p>JWT-validated REST APIs scaled on Docker/Kubernetes with secure OAuth/OIDC integrations.</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="99">0</span>
+            <span class="metric-suffix">.99%</span>
+            <h3>Service uptime</h3>
+            <p>API-first contracts, hardened service templates, and operational discipline supported backend reliability.</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="45">0</span>
+            <span class="metric-suffix">%</span>
+            <h3>Incident reduction</h3>
+            <p>CI/CD gates, deployment verification, and observability caught problems earlier in the release path.</p>
+          </article>
+          <article class="metric-card reveal">
+            <span class="metric-number" data-count="40">0</span>
+            <span class="metric-suffix">K+</span>
+            <h3>Users protected</h3>
+            <p>JWT-secured backend endpoints served business domains with clear authorization and service boundaries.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section architecture-section" id="architecture">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Architecture Diagram</p>
+          <h2>Identity control plane for tenants, tokens, services, and release health.</h2>
+          <p>
+            A practical backend map for secure IAM: route to the right tenant, validate tokens against trusted keys,
+            enforce scoped service access, publish events, and verify the deployment with live health signals.
+          </p>
+        </div>
+        <div class="diagram-panel reveal">
+          <svg class="iam-diagram" viewBox="0 0 1280 610" role="img" aria-labelledby="diagramTitle diagramDesc">
+            <title id="diagramTitle">IAM backend architecture diagram</title>
+            <desc id="diagramDesc">Tenant sign-in flows connect to Google Identity Platform, OAuth/OIDC validation, JWT and JWKS middleware, API services, Pub/Sub events, and deployment verification.</desc>
+            <defs>
+              <filter id="glow" x="-45%" y="-45%" width="190%" height="190%">
+                <feGaussianBlur stdDeviation="5" result="blur"></feGaussianBlur>
+                <feMerge>
+                  <feMergeNode in="blur"></feMergeNode>
+                  <feMergeNode in="SourceGraphic"></feMergeNode>
+                </feMerge>
+              </filter>
+              <linearGradient id="flowGradient" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#27e4d2"></stop>
+                <stop offset="25%" stop-color="#f6cf4d"></stop>
+                <stop offset="50%" stop-color="#82e287"></stop>
+                <stop offset="75%" stop-color="#7ea8ff"></stop>
+                <stop offset="100%" stop-color="#ff6f9f"></stop>
+              </linearGradient>
+            </defs>
+
+            <path class="flow flow-primary" d="M112 238 C224 126, 372 116, 488 214 C596 306, 704 322, 820 250 C938 174, 1062 164, 1164 238"></path>
+            <path class="flow flow-secondary" d="M276 382 C410 500, 620 516, 776 430 C864 382, 918 314, 1018 324"></path>
+            <path class="flow flow-risk" d="M390 176 C504 72, 670 80, 794 174 C902 256, 956 238, 1052 188"></path>
+            <path class="flow flow-verify" d="M1036 428 C900 532, 676 552, 520 488"></path>
+
+            <g class="node node-a">
+              <rect x="56" y="188" width="214" height="138" rx="8"></rect>
+              <text x="163" y="246" text-anchor="middle" class="node-title">Tenant entry</text>
+              <text x="163" y="286" text-anchor="middle" class="node-meta">domain | tenant | role</text>
+            </g>
+
+            <g class="node node-b">
+              <rect x="336" y="116" width="248" height="142" rx="8"></rect>
+              <text x="460" y="176" text-anchor="middle" class="node-title">GIP config</text>
+              <text x="460" y="216" text-anchor="middle" class="node-meta">SAML | OIDC | social</text>
+            </g>
+
+            <g class="node node-c">
+              <rect x="664" y="230" width="258" height="146" rx="8"></rect>
+              <text x="793" y="290" text-anchor="middle" class="node-title">JWT guard</text>
+              <text x="793" y="330" text-anchor="middle" class="node-meta">JWKS | kid | iss/aud</text>
+            </g>
+
+            <g class="node node-d">
+              <rect x="1010" y="184" width="222" height="138" rx="8"></rect>
+              <text x="1121" y="242" text-anchor="middle" class="node-title">API surface</text>
+              <text x="1121" y="282" text-anchor="middle" class="node-meta">REST | gRPC | scopes</text>
+            </g>
+
+            <g class="node node-e">
+              <rect x="936" y="390" width="246" height="132" rx="8"></rect>
+              <text x="1059" y="444" text-anchor="middle" class="node-title">Release health</text>
+              <text x="1059" y="480" text-anchor="middle" class="node-meta">Harness | AppD</text>
+              <text x="1059" y="508" text-anchor="middle" class="node-meta">OTel | Grafana</text>
+            </g>
+
+            <g class="node node-f">
+              <rect x="342" y="408" width="374" height="128" rx="8"></rect>
+              <text x="372" y="452" class="callout-label">WORK I KEEP CHOOSING</text>
+              <text x="372" y="486" class="callout-main">make trust boundaries visible</text>
+              <text x="372" y="518" class="callout-main muted-line">before they become incidents</text>
+            </g>
+
+            <g class="mini-node">
+              <rect x="742" y="96" width="230" height="90" rx="8"></rect>
+              <text x="857" y="132" text-anchor="middle">Events</text>
+              <text x="857" y="162" text-anchor="middle">Pub/Sub | Kafka</text>
+            </g>
+          </svg>
+          <div class="mobile-iam-flow" aria-label="IAM backend architecture">
+            <article class="mobile-flow-card accent-teal">
+              <h3>Tenant entry</h3>
+              <p>domain | tenant | role</p>
+            </article>
+            <article class="mobile-flow-card accent-gold">
+              <h3>GIP config</h3>
+              <p>SAML | OIDC | social</p>
+            </article>
+            <article class="mobile-flow-card accent-green">
+              <h3>JWT guard</h3>
+              <p>JWKS | kid | iss/aud</p>
+            </article>
+            <article class="mobile-flow-card accent-pink">
+              <h3>API surface</h3>
+              <p>REST | gRPC | scopes</p>
+            </article>
+            <article class="mobile-flow-card accent-blue">
+              <h3>Release health</h3>
+              <p>Harness | AppD | OTel</p>
+            </article>
+            <article class="mobile-flow-card mobile-callout">
+              <span>WORK I KEEP CHOOSING</span>
+              <h3>make trust boundaries visible before they become incidents</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>IAM, secure APIs, cloud microservices, and release verification.</h2>
+        </div>
+        <div class="timeline">
+          <article class="experience-item reveal">
+            <div class="experience-meta">
+              <span>Mar 2025 - Present</span>
+              <span>Chicago, IL</span>
+            </div>
+            <div class="experience-body">
+              <h3>Sprouts AI</h3>
+              <p class="experience-title">Senior Software Engineer (Backend / IAM)</p>
+              <ul>
+                <li>Shipped multi-tenant authentication on Google Identity Platform (GIP) - each customer tenant had isolated sign-in configs and IdP allowlists (SAML/OIDC for enterprise, email/password and Social Login for standard tenants); built a blocking function that ran on sign-in to check email domain, tenant ID, and custom allowlist/role mapping, enriching claims or rejecting with controlled errors - preventing cross-tenant access even when external IdP auth succeeded.</li>
+                <li>Architected OAuth 2.0 flows for diverse client types - Authorization Code + PKCE for browser SPAs, server-side JWT validation for protected APIs, and Client Credentials for service-to-service flows; derived tenant context from trusted JWT claims and request routing rather than user-editable fields, eliminating a class of parameter-tampering attacks.</li>
+                <li>Built backend auth middleware that validated JWT access tokens by fetching the IdP's JWKS, caching by kid, verifying signature, enforcing iss/aud, and rejecting expired tokens with a clean 401; added kid-rotation fallback (refresh JWKS once on cache miss before rejecting) - fixed an earlier version that only decoded payloads without verifying signatures, closing a critical token-tampering vulnerability.</li>
+                <li>Drove deployment verification using Harness + AppDynamics health-source patterns - post-deployment pipelines compared error rate, latency, and transaction-health metrics against baseline, marking deployments unhealthy on regression; mentored peers via design slams, code reviews, and brown bags on identity architecture and resilience patterns.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-item reveal">
+            <div class="experience-meta">
+              <span>Aug 2023 - Mar 2025</span>
+              <span>Chicago, IL</span>
+            </div>
+            <div class="experience-body">
+              <h3>Resilience Inc</h3>
+              <p class="experience-title">Senior Software Engineer (Backend / Cloud)</p>
+              <ul>
+                <li>Built cloud-native microservices in Python (FastAPI) and Node.js with OAuth 2.0 / OIDC integrations and JWT-validated REST APIs - scaled to 500K+ monthly requests on Docker / Kubernetes with Helm-based deployments and horizontal autoscaling.</li>
+                <li>Designed event-driven workflows with Pub/Sub-style messaging for cross-service communication; implemented secure scope management and token rotation patterns for service-to-service calls and consumed third-party APIs requiring OAuth client credentials.</li>
+                <li>Engineered CI/CD pipelines on GitLab CI and GitHub Actions with automated deployment verification - cutting release cycles from 2 weeks to 2 days and reducing production incidents 45% through earlier defect detection and observability-driven gates.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="experience-item reveal">
+            <div class="experience-meta">
+              <span>Apr 2018 - Aug 2023</span>
+            </div>
+            <div class="experience-body">
+              <h3>Tata Steel</h3>
+              <p class="experience-title">Software Engineer (Backend / Microservices / Cloud)</p>
+              <ul>
+                <li>Architected microservices in Java (Spring Boot) and Python on GCP, AWS, and Kubernetes - designed API-first contracts, OpenAPI/Swagger documentation, and JWT-secured REST endpoints for 40K+ users across 5+ business domains, achieving 99.99% uptime and 40% faster API response times.</li>
+                <li>Created reusable backend service templates and design patterns for new services, established documentation and onboarding standards, and led a 12-person engineering team through full Agile SDLC (design reviews, code reviews, CI/CD on Jenkins, JIRA delivery) - cutting production incidents 50%.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Project Evidence</p>
+          <h2>Secure APIs, agent tooling, event pipelines, and systems fundamentals.</h2>
+          <p>Demo and source links are separated whenever a live demo exists.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <p class="project-type">Secure API / RAG</p>
+            <h3>AskMyStore</h3>
+            <p>Full-stack RAG app with FastAPI, React, vector retrieval, grounded LLM Q&A, and secure API-first patterns.</p>
+            <div class="tag-row"><span>FastAPI</span><span>React</span><span>JWT APIs</span><span>Vector Search</span></div>
+            <div class="project-links">
+              <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card featured reveal">
+            <p class="project-type">Trading / Monitoring</p>
+            <h3>TradeSentinel</h3>
+            <p>Market-aware dashboard focused on signal visibility, portfolio state, active monitoring, and decision support.</p>
+            <div class="tag-row"><span>Dashboard</span><span>Signals</span><span>Monitoring</span></div>
+            <div class="project-links">
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-type">Agentic Tooling</p>
+            <h3>LangChain Chat with Search</h3>
+            <p>Tool-use orchestration with web search, Wikipedia APIs, zero-shot reasoning, and secure integration patterns.</p>
+            <div class="tag-row"><span>Python</span><span>LangChain</span><span>Tools</span></div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-type">Event-Driven Backend</p>
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Streaming ingestion and analytics workflow demonstrating event processing, reliability, and pipeline design.</p>
+            <div class="tag-row"><span>Streaming</span><span>Pipeline</span><span>Analytics</span></div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-type">Low-Latency Systems</p>
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>C++ feed handler focused on packet processing discipline, throughput, and reliable market data handling.</p>
+            <div class="tag-row"><span>C++</span><span>Networking</span><span>Market Data</span></div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-type">Publication</p>
+            <h3>IEEE Movie Recommendation Study</h3>
+            <p>Comparative study across collaborative, content-based, and hybrid recommendation models with feature engineering and error-function improvements.</p>
+            <div class="tag-row"><span>Research</span><span>Evaluation</span><span>Recommenders</span></div>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-type">Operating Systems</p>
+            <h3>EXPOS</h3>
+            <p>Experimental operating system work covering process control, memory, system calls, and low-level debugging.</p>
+            <div class="tag-row"><span>OS</span><span>Systems</span><span>Debugging</span></div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-type">Kernel Programming</p>
+            <h3>Character Device Driver</h3>
+            <p>Linux character device driver implementation focused on kernel interfaces, file operations, and systems testing.</p>
+            <div class="tag-row"><span>C</span><span>Linux</span><span>Kernel</span></div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-type">Application</p>
+            <h3>STRANGERS</h3>
+            <p>End-to-end application project demonstrating backend structure, product thinking, and user-facing delivery.</p>
+            <div class="tag-row"><span>Backend</span><span>Application</span><span>Delivery</span></div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-type">Hardware Design</p>
+            <h3>16-Bit RISC Processor</h3>
+            <p>Computer architecture lab project covering datapath design, instruction execution, and digital logic fundamentals.</p>
+            <div class="tag-row"><span>RISC</span><span>Architecture</span><span>Logic</span></div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-type">iOS App</p>
+            <h3>Pitch Perfect</h3>
+            <p>iOS application focused on audio interaction, mobile UI flow, and Swift application fundamentals.</p>
+            <div class="tag-row"><span>Swift</span><span>iOS</span><span>Audio</span></div>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source code</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Technical Range</p>
+          <h2>Stack I use to make backend identity systems dependable.</h2>
+        </div>
+        <div class="skill-cloud reveal" aria-label="Technical skills">
+          <span>Google Identity Platform</span>
+          <span>OAuth 2.0</span>
+          <span>OIDC</span>
+          <span>SAML</span>
+          <span>Social Login</span>
+          <span>Authorization Code + PKCE</span>
+          <span>Client Credentials</span>
+          <span>JWT</span>
+          <span>JWKS</span>
+          <span>kid Rotation</span>
+          <span>iss/aud Enforcement</span>
+          <span>Python</span>
+          <span>FastAPI</span>
+          <span>Go</span>
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>GCP</span>
+          <span>GKE</span>
+          <span>Pub/Sub</span>
+          <span>Kafka</span>
+          <span>Kubernetes</span>
+          <span>Docker</span>
+          <span>Harness</span>
+          <span>AppDynamics</span>
+          <span>OpenTelemetry</span>
+          <span>Grafana</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div>
+        <p class="eyebrow">Profiles</p>
+        <h2>Dev Kumar</h2>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
